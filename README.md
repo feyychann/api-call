@@ -1,20 +1,36 @@
+Author:
 Maribel F. Frianeza
+
+Project Title:
 api-call
-This project is about API, I used the POSTMAN and in the screen recording. I demonstrate the steps when creating or using the GET, POST, PUT, PATCH, DELETE.
-Setup instructions:
-1. You need to create a Laravel project named api-call
-2. Then after you created it, you will copy the code of Sir Carl in the github like the StudentController.php etc.
-3. I also downloaded the SQLite Viewer.
-4. after that we will now go to the POSTMAN.
-5. We need to install the POSTMAN.
-6. Then sign in the github acc to the POSTMAN.
-7. After that you will need to pick waht workspace are you using. You need to use the workspace that is connected to your github.
-8. Then now we need to add the collection and rename it to "api-call".
-9. then add the HTTP Request and add all the needed data like GET,POST, PUT, PATCH,DELETE.
-10. After that you need to paste the link of the table you created earlier in the laravel, that is the students table.
-11. then after that in the POST request, you will go to the raw and then click the JSON in the last button.
-12. After you input all the needed data, save it and click the send button in the upper right.
-13. You can check if the data you added is in the database by going to the seeders and click the database.sqlite and choose the student table.
-14. do it all in the following HTTP Rrquest but in the delete we dont need to input a data in the raw. You just need to select the id of the student you wanted to deleted in the database or the table.
-(Please watch the video for further explanation in the POSTMAN presentation.)
+
+Description:
+This is my project for ELECTIVE 1. In this project I showed how to make API CALLS using the POSTMAN extension. I also have routes and controller. 
+
+Setup Instruction: 
+1. You need to clone this repository and open the project folder.
+2. Then you need to install the LaravelHerd then use the SQLite Viewer so that you dont need to use the MySQL Apache.
+3. After that you will go to the project folder and run the 'composer install'.
+4. Next is you need to copy the `.env.example` to `.env` and you need to set your database details.
+5. Then type in the terminal the `php artisan key:generate`.
+6. And the `php artisan migrate`.
+7. After that you need to start the local server in the terminal, you need to type the 'php artisan serve'.
+8. Now open the `http://127.0.0.1:8000/api/students` in your browser to get the students table data.
+9. After that we will now go to the POSTMAN.
+
+POSTMAN INSTRUCTION:
+1. You need to download the POSTMAN in the extension (note: you will see the logo of postman below the extensionand you need to click that to go to the POSTMAN UI)  and sign in your github acc there.
+2. Use the workspace that is connected to your github.
+3. Then make a new collection for this project.
+4. After that you will create a HTTPS REQUEST, i named mine this:
+`GET /api/fetch-student-data`
+`GET /api/fetch-student-data-id`
+`POST /api/insert-student-data-id`
+`PUT /api/modify-all-fields-student-data`
+`PATCH /api/patch-fields-student-data-id`
+`DELETE /api/delete-student-data-id`
+`DELETE /api/delete-all-student-data`
+Also take note:  for POST, PUT, and PATCH requests, you need to choose the raw and the JSON body and add the needed fields.
+
+Demo Tutorial:
 https://drive.google.com/drive/folders/1pkYziAdhWuF18uUzlvWXfhQz-3gpnHkZ?usp=sharing 
